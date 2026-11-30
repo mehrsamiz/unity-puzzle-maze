@@ -8,7 +8,7 @@ A first-person puzzle maze built in Unity and C#. Explore a grid-based maze, int
 2. Open [`Assets/Scenes/SampleScene.unity`](Assets/Scenes/SampleScene.unity) and press **Play**.
 3. Move with **WASD**, look with the **mouse**, and press **E** while facing a puzzle wall to interact.
 
-The repository history records that some font files and an imported model folder were omitted. You may see missing asset references in the editor.
+Some font files and an imported model folder were omitted. You may see missing asset references in the editor.
 
 ## Source overview
 
